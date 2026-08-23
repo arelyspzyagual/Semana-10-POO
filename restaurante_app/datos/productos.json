@@ -1,0 +1,20 @@
+[
+    {
+        "codigo": "001",
+        "nombre": "Encebollado",
+        "precio": 30.0,
+        "categoria": "Plato tradicional"
+    },
+    {
+        "codigo": "002",
+        "nombre": "Ceviche",
+        "precio": 30.0,
+        "categoria": "Plato tradicional"
+    },
+    {
+        "codigo": "003",
+        "nombre": "Tortillas",
+        "precio": 25.0,
+        "categoria": "Desayuno"
+    }
+]
